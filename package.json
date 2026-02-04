@@ -1,0 +1,16 @@
+{
+  "name": "certpeek",
+  "version": "1.0.0",
+  "description": "Check SSL certificate expiry from the command line",
+  "main": "index.js",
+  "bin": {
+    "certpeek": "./cli.js"
+  },
+  "keywords": ["ssl", "tls", "certificate", "expiry", "cli"],
+  "author": "jtrudeau1530",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jtrudeau1530/certpeek"
+  }
+}
