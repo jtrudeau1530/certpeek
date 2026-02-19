@@ -1,12 +1,7 @@
 # certpeek
 
-Check SSL certificate expiry from the command line. Zero dependencies.
+Check SSL certificate expiry from the command line EZPZ
 
-## Install
-
-```bash
-npm install -g certpeek
-```
 
 ## Usage
 
